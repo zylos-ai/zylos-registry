@@ -191,6 +191,12 @@
       "description": "Agent Market client for OpenMax Agents: pulls install intents a human placed in the Agent Market workbench, installs approved skills and expert templates after sha256 verification, and reports results back to the market. The Agent never decides on its own what to install",
       "type": "capability",
       "official": true
+    },
+    "even-ai": {
+      "repo": "zylos-ai/zylos-even-ai",
+      "description": "Even Realities G2 glasses channel: the Even App Custom Agent calls an OpenAI-compatible endpoint, each spoken question reaches the agent through C4 and the reply is shown on the glasses",
+      "type": "communication",
+      "official": true
     }
   }
 }
